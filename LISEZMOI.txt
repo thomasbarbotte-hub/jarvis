@@ -1,0 +1,2 @@
+JARVIS - projet personnel. Les fichiers .exe sont compiles automatiquement par GitHub
+(onglet Actions) et publies dans Releases. Aucune donnee personnelle ne se trouve dans ce depot.
